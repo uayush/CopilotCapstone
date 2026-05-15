@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "auto_push": true,
+  "commit_message_template": {
+    "requirements": "feat: Add requirements for {feature}",
+    "design": "docs: Add design for {feature}",
+    "test": "test: Add test cases for {feature}",
+    "bug": "fix: Update documentation for {bug_id}",
+    "default": "docs: Update {feature}"
+  },
+  "branch_strategy": "main",
+  "create_branch": false,
+  "branch_prefix": "docs/",
+  "update_jira": true,
+  "notification": {
+    "enabled": false,
+    "channels": []
+  },
+  "audit_logging": true,
+  "applies_to": [
+    "Documents/requirements/**/*.md",
+    "Documents/design/**/*.md",
+    "Documents/specifications/**/*.md",
+    "reports/**/*"
+  ]
+}

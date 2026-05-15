@@ -1,0 +1,5 @@
+# Ignore credentials file to prevent accidental commit
+.credentials.json
+*.key
+*.pem
+secrets/

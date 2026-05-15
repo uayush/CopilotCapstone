@@ -1,0 +1,24 @@
+{
+    "airun.settings": {
+        "workspaceId": "04e08174-077c-4833-8853-2e935a32715c"
+    },
+    "github.copilot.chat.mcp.servers": {
+        "jira": {
+            "command": "npx",
+            "args": ["-y", "@modelcontextprotocol/server-jira"],
+            "env": {
+                "JIRA_URL": "https://uayush.atlassian.net",
+                "JIRA_EMAIL": "uayush@gmail.com",
+                "JIRA_API_TOKEN": "YOUR_JIRA_TOKEN_HERE",
+                "JIRA_PROJECT": "KAN"
+            }
+        },
+        "git": {
+            "command": "npx",
+            "args": ["-y", "@modelcontextprotocol/server-git"],
+            "env": {
+                "GIT_REPO_PATH": "c:\\Users\\ayush_utreja\\Documents\\copilot Capstone"
+            }
+        }
+    }
+}

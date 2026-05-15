@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-jira"],
+      "env": {
+        "JIRA_URL": "https://uayush.atlassian.net",
+        "JIRA_EMAIL": "uayush@gmail.com",
+        "JIRA_API_TOKEN": "YOUR_JIRA_API_TOKEN_HERE",
+        "JIRA_PROJECT": "KAN"
+      }
+    },
+    "git": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-git"],
+      "env": {
+        "GIT_REPO_PATH": "c:\\Users\\ayush_utreja\\Documents\\copilot Capstone"
+      }
+    }
+  }
+}
